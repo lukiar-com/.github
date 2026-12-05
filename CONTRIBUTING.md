@@ -82,6 +82,18 @@ Si eres parte del equipo y aún no tienes acceso al workspace o a un repo concre
 4. Completar la [plantilla de Pull Request](./PULL_REQUEST_TEMPLATE.md)
 5. Enlazar el ticket de la tarea
 
+## Ciclo de un PR
+
+- **Listo o borrador.** Ábrelo listo si la tarea está terminada y verificada. Si falta algo
+  concreto, ábrelo como borrador y explica en `## Falta` qué falta, quién lo resuelve y cómo se
+  comprueba.
+- **Unir lo decide el titular.** Ningún PR se une sin su autorización explícita, también los de
+  solo documentación. En los frontends, unir publica en producción.
+- **Nada queda sin informar.** Quien abre un PR lo informa al titular con su efecto al unir y una
+  recomendación (unir, esperar, completar o cerrar).
+- **Vencidos.** Un PR con 14 días sin movimiento se revisa con el titular para retomarlo, unirlo
+  o cerrarlo; al cerrarlo se deja un comentario con el motivo.
+
 ---
 
 ## Reportes y propuestas
