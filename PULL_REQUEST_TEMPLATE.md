@@ -1,4 +1,5 @@
-<!-- Unir un PR siempre lo decide el titular. Estas secciones le dan lo que necesita
+<!-- Abre el PR en borrador: su CI corre una vez, cuando el titular autoriza unir.
+Unir un PR siempre lo decide el titular. Estas secciones le dan lo que necesita
 para decidir; no cambies sus títulos, porque la cola de PR de la organización los lee. -->
 
 ## Qué cambia
@@ -16,8 +17,8 @@ Agrega migraciones, orden entre repos o cambios visibles para los clientes. -->
 
 ## Falta
 
-<!-- Solo si abres el PR como borrador: una línea por pendiente con qué falta, quién lo resuelve
-y cómo se comprueba. Si no es borrador, borra esta sección. -->
+<!-- «Nada» si el PR está terminado y verificado. Si no, una línea por pendiente con qué falta,
+quién lo resuelve y cómo se comprueba. -->
 
 ## Ticket / issue
 
