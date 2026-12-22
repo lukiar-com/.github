@@ -78,15 +78,18 @@ Si eres parte del equipo y aún no tienes acceso al workspace o a un repo concre
 
 1. Rama desde `main` actualizado
 2. Commits con Conventional Commits
-3. Lint + tests locales del repo tocado
+3. Todo lo que corre el `ci` del repo, probado en local: lint, tipos, pruebas y build
 4. Completar la [plantilla de Pull Request](./PULL_REQUEST_TEMPLATE.md)
 5. Enlazar el ticket de la tarea
+6. Lo que sale junto en un repo va en un solo PR
 
 ## Ciclo de un PR
 
-- **Listo o borrador.** Ábrelo listo si la tarea está terminada y verificada. Si falta algo
-  concreto, ábrelo como borrador y explica en `## Falta` qué falta, quién lo resuelve y cómo se
-  comprueba.
+- **Siempre en borrador.** Sube la rama una vez, al terminar, y abre el PR en borrador.
+  `## Falta` dice «Nada» si la tarea está terminada y verificada; si no, qué falta, quién lo
+  resuelve y cómo se comprueba.
+- **El CI corre una vez.** Un borrador no corre el CI. Corre cuando el titular autoriza unir y
+  el PR pasa a listo. Si falla, se corrige en local y se relanza una sola vez.
 - **Unir lo decide el titular.** Ningún PR se une sin su autorización explícita, también los de
   solo documentación. En los frontends, unir publica en producción.
 - **Nada queda sin informar.** Quien abre un PR lo informa al titular con su efecto al unir y una
